@@ -1,0 +1,33 @@
+*{
+
+}
+body{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid black;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+input,button{
+    padding: 10px;
+    margin: 15px;
+    width: 400px;
+}
+button{
+    background-color: greenyellow;
+    cursor: pointer;
+    border-radius: 20px;
+}

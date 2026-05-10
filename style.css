@@ -1,0 +1,47 @@
+
+.todo-cont {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 90vh;
+    width: 100%;
+}
+
+.todo-display {
+    border: 1px solid black;
+    padding: 10px 13px;
+
+}
+
+input,
+button {
+    padding: 10px 12px;
+
+}
+
+.style-cont{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid black;
+    margin-top: 2vh;
+}
+
+.tasks-display{
+    margin-top: 5vh;
+}
+
+.task-style {
+    padding: 10px;
+    margin: 0;
+}
+
+.img-style {
+    width: 40px;
+    height: 40px;
+}
+
+.userh1-style{
+    text-align: center;
+} 
